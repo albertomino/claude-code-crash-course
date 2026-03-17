@@ -26,3 +26,16 @@
 # Section 3: The GIST of Claude Code
 
 [Demo Project: HookHub](https://github.com/emarco177/claude-code-crash-course/tree/project/hookhub/hookhub)
+
+[Playwright MCP](https://github.com/microsoft/playwright-mcp)
+
+Notes: 
+To install playwright mcp we add -s user at the end of the command in order to have it available for all the projects.
+
+```bash 
+claude mcp add playwright npx @playwright/mcp@latest -u user
+```
+
+### Rules
+[Cursor rules](https://cursor.directory/rules)
+
